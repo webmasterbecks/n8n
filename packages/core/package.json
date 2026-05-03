@@ -51,13 +51,13 @@
   "dependencies": {
     "@n8n/client-oauth2": "workspace:*",
     "aws4": "1.11.0",
-    "axios": "1.6.7",
+    "axios": "1.15.0",
     "concat-stream": "2.0.0",
     "cron": "1.7.2",
     "fast-glob": "3.2.12",
     "file-type": "16.5.4",
     "form-data": "4.0.0",
-    "lodash": "4.17.21",
+    "lodash": "4.18.1",
     "luxon": "^3.4.4",
     "mime-types": "2.1.35",
     "n8n-workflow": "workspace:*",
@@ -66,7 +66,7 @@
     "pretty-bytes": "5.6.0",
     "qs": "6.11.0",
     "typedi": "0.10.0",
-    "uuid": "8.3.2",
+    "uuid": "14.0.0",
     "xml2js": "0.6.2"
   }
 }
